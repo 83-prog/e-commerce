@@ -1,0 +1,46 @@
+.signUpPage{
+    padding: 60px 30px;
+}
+
+.signUppageContent{
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #000;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.InputFild input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.signUppageContent h2{
+     font-size: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.continueButton button{
+    background-color: orange;
+    color: #000;
+    font-weight: bold;
+    width: 100%;
+    margin: 20px 0px;
+}
+
+.continueButton button:hover{
+ color: #000 !important;
+}
+
+.signUppageContent h4{
+    margin: 10px 0px;
+}
+
+.loginhere{
+    color: hsl(207, 82%, 63%);
+    cursor: pointer;
+}

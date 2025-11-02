@@ -1,0 +1,50 @@
+.relatedProductItem{
+     display: grid
+;
+    grid-template-columns: auto auto auto auto;
+    margin-top: 3em;
+    justify-content: space-between;
+    gap: 13px;
+}
+
+
+.relatedProductItem .ProductCard{
+    display: block !important;
+    overflow: hidden !important;
+}
+
+
+.relatedProductItem .product-image img{
+      width: 325px;
+    height: 400px;
+}
+
+.relatedProductItem .product-image{
+    display: block;
+    overflow: hidden;
+    width: auto;
+    height: auto;
+}
+
+.relatedProductItem p {
+    text-align: left;
+    padding: 7px 0px;
+    font-size: 20px;
+    color: #000;
+}
+
+.relatedProductItem .product-info h4{
+    font-size: 22px;
+}
+
+.relatedProductItem .price{
+      display: flex
+;
+    gap: 10px;
+    align-items: center;
+}
+
+.relatedProductItem .old_price{
+    text-decoration: line-through;
+    color: #999;
+}

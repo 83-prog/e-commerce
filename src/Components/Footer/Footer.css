@@ -1,0 +1,49 @@
+.topValue img{
+    width: auto;
+    height: 40px;
+}
+
+.FooterDiv{
+    padding: 60px 30px;
+    background-color: #000;
+}
+
+.topValue a{
+    display: block;
+        display: block;
+    line-height: 26px;
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+
+.topValue a:hover{
+   text-decoration: underline;
+   text-decoration-color: orange;
+   text-decoration-thickness: 2px; 
+}
+
+
+.footer_div-content{
+        display: grid;
+    grid-auto-flow: column;
+    padding: 60px 30px;
+    background: darkgray;
+    border-radius: 10px;
+}
+
+.topValue img{
+margin-bottom: 1em;
+}
+
+.footerTopHeading h4{
+    color: #fff;
+    margin-bottom: 1em;
+    font-size: 22px;
+}
+
+
+.footerText{
+        line-height: 30px;
+    font-weight: 500;
+}

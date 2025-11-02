@@ -1,0 +1,24 @@
+
+.description{
+    padding: 30px 20px;
+}
+
+.dis_value{
+    display: flex;
+}
+
+.dis_left{
+        border: 1px solid #ccc;
+    padding: 12px 15px;
+}
+
+.dis_right{
+        border: 1px solid #ccc;
+    padding: 12px 15px;
+}
+
+.description_text{
+        padding: 30px 20px;
+    border: 1px solid #ccc;
+    line-height: 25px;
+}

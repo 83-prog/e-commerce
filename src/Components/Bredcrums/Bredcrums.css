@@ -1,0 +1,122 @@
+.bredcrum p{
+    text-align: center;
+    padding: 30px 30px;
+    font-size: 1.5em;
+}
+
+.bredcrum a{
+        color: #b08b0e;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.bredcrum_img{
+padding: 0px 30px;
+    display: flex
+;
+    column-gap: 20px;
+    padding-bottom: 3em;
+}
+
+.bredcrum_left-img img{
+  width: 120px;
+    height: 120px;
+    object-fit: fill;
+}
+
+.bredcrum_content img{
+width: auto;
+    height: min(500px);
+} 
+
+.rationIcon{
+    display: flex
+;
+    align-items: center;
+    column-gap: 20px;
+    padding: 15px 0px;
+    font-size: 22px;
+    color: #e09815;
+}
+
+.rationIcon span{
+        font-weight: 700;
+    color: #000;
+}
+
+
+.productPrice{
+    font-size: 20px;
+}
+
+.productPrice span{
+    color: #625f5f;
+    text-decoration: line-through;
+    text-decoration-thickness: from-font;
+}
+
+.productPrice h4{
+    display: flex;
+    column-gap: 10px;
+}
+
+
+.dis_text{
+     text-align: left;
+    margin: 10px 0px;
+    font-size: 16px;
+    max-width: 500px;
+}
+
+.bredcrumContent{
+    flex: 1 0 auto;
+}
+
+
+.AddTocartButton{
+    margin-top: 1.2em;
+    width: max(300px);
+}
+
+
+.AddTocartButton span{
+    text-decoration: none;
+    color: #fff;
+}
+
+.AddTocartButton .heroButton button{
+    background-color: #000;
+    color: #fff !important;
+    width: 100%;
+}
+
+
+.AddTocartButton .heroButton button:hover{
+    background-color: #e09815 !important;
+    color: #000;
+}
+.AddTocartButton .heroButton button:hover span{
+   font-weight: bold;
+    color: #000 !important;
+}
+
+
+.categoryOption{
+    margin-top: 1.2em;
+}
+
+
+.Heading_text{
+        text-align: center;
+    display: flex
+;
+    justify-content: center;
+    padding: 30px 30px;
+    font-size: 2em;
+    gap: 10px;
+}
+
+.bredcrum_content{
+    display: block;
+    overflow: hidden;
+}

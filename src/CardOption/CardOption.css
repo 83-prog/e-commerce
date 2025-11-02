@@ -1,0 +1,143 @@
+.cardOption {
+  width: 90%;
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+
+/* Heading row */
+.topHeadingValue {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  text-align: center;
+  font-weight: 600;
+  background: #f5f5f5;
+  padding: 10px 0;
+  border-bottom: 2px solid #ddd;
+}
+
+/* Each product row */
+.cartRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  text-align: center;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cartImg img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.cartRemove button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cartRemove button:hover {
+  background: darkred;
+}
+
+
+
+.subTotalVal{
+    margin-top: 2em;
+}
+
+.subTotalleft h2{
+    font-size: 2em;
+    color: red;
+}
+
+
+.subTotalValue{
+    max-width: 500px;
+    display: flex
+;
+    justify-content: space-between;
+    padding: 5px 0px;
+    font-size: 22px;
+    border-bottom: 2px solid #f5e3c3;
+    margin-top: 10px;
+}
+
+.shoppingFree{
+       max-width: 500px;
+    display: flex
+;
+    justify-content: space-between;
+    padding: 5px 0px;
+    font-size: 22px;
+    border-bottom: 2px solid #f5e3c3;
+    margin-top: 10px; 
+}
+
+.TotalVal{
+           max-width: 500px;
+    display: flex
+;
+    justify-content: space-between;
+    padding: 5px 0px;
+    font-size: 22px;
+    border-bottom: 2px solid #f5e3c3;
+    margin-top: 10px; 
+}
+
+
+.ProcedToCheckOut{
+    margin-top: 20px;
+}
+
+.ProcedToCheckOut button{
+        padding: 15px 20px;
+    border: none;
+    background: #000;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+.subTotalValueContent{
+        display: flex
+;
+    justify-content: space-between;
+}
+
+.subTotalleft{
+    width: 50%;
+}
+
+.promoInput{
+    margin-top: 10px;
+}
+
+.promoInput input{
+font-size: 18px;
+    padding: 14px;
+    background: #f3f3f3;
+    border: none;
+    width: 100%;
+}
+
+.promoInput input:focus-visible{
+    outline: none;
+}
+
+.subTotalRight button{
+    float: right;
+    padding: 10px 22px;
+    margin-top: 6px;
+    border: none;
+    background: #000;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+}

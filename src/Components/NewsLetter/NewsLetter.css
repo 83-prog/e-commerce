@@ -1,0 +1,55 @@
+.NewsDiv{
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.inputDivContent{
+     display: flex;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 5px 10px;
+    padding-top: 2em;
+}
+
+
+
+.inputDivContent input{
+border: 2px solid #000;
+    width: 100%;
+    padding: 10px 40px 10px 20px;
+    border-radius: 50px 0px 0px 50px;
+    border-right: none;
+    height: 50px;
+    font-size: 18px;
+}
+
+.inputDivContent input:focus-visible{
+    outline: none;
+}
+
+
+.inputDivContent .heroButton button{
+    border-radius: 50px;
+    padding: 17px 10px !important;
+        translate: -30px;
+        height: 50px;
+        font-weight: bold;
+}
+
+.inputDivContent .heroButton button:hover{
+ background-color: orange !important;
+ color: #000 !important;
+}
+
+.NewsHeading h1{
+font-size: 3em;
+}
+
+.NewsP_text{
+    margin-top: 12px;
+}
+
+.NewsP_text p{
+    font-size: 20px;
+}
+
